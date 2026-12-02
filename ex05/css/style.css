@@ -1,0 +1,31 @@
+body{
+    margin: 0;
+    padding: 80px 50px 20px 50px;}
+.title{
+    color:  #C2185B;
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 0;
+    font-size: xx-large;}
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;}
+.imgg{margin: 30px;}
+.img{height: 300px;}
+.list{
+    background-color: #FFC0CB;
+    padding: 0px 3px 0px 3px;
+    display: inline-block;}
+.list p{
+    font-size: 15px;
+    font-weight: 700;}
+.footer{
+    margin-right: 300px;
+    margin-top: 0;}
+.footer p{
+    color:#0000EE;
+    text-align: end;
+    font-weight: 700;
+    text-decoration: underline;}
