@@ -42,7 +42,7 @@ git clone https://github.com/nguyenviettoan456/cse122-2551261089.git
 
 ## 5. Screenshot - Ảnh chụp kết quả
 
-![Giao diện bài tập 08](images/anhketqua.png)
+![Giao diện bài tập 08](ex08/images/anhketqua.png)
 
 # Bài 09 - Trang hồ sơ cá nhân (CV)
 
@@ -94,7 +94,7 @@ git clone https://github.com/nguyenviettoan456/cse122-2551261089.git
 
 ## 5. Screenshot - Ảnh chụp kết quả
 
-![Giao diện bài tập 09](images/anhketqua.png)
+![Giao diện bài tập 09](ex09/images/anhketqua.png)
 
 # Bài 10 - Biểu mẫu liên hệ với chúng tôi
 
@@ -150,7 +150,7 @@ git clone https://github.com/nguyenviettoan456/cse122-2551261089.git
 
 ## 5. Screenshot - Ảnh chụp kết quả
 
-![Giao diện bài tập 10](images/anhketqua.png)
+![Giao diện bài tập 10](ex10/images/anhketqua.png)
 
 
 # Bài 11 - Thư viện ảnh Việt Nam
@@ -211,4 +211,4 @@ git clone https://github.com/nguyenviettoan456/cse122-2551261089.git
 
 ## 5. Screenshot - Ảnh chụp kết quả
 
-![Giao diện bài tập 11](images/anhketqua.png)
+![Giao diện bài tập 11](ex11/images/anhketqua.png)
