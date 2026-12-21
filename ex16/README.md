@@ -48,4 +48,4 @@ git clone https://github.com/nguyenviettoan456/cse122-2551261089.git
 
 ## 5. Screenshot - Ảnh chụp kết quả
 
-![Giao diện bài tập 16](ex16/images/image.png)
+![Giao diện bài tập 16](images/image.png)
