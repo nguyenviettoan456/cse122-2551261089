@@ -1,0 +1,283 @@
+:root {
+    --chu-nut: #fff;
+    --nut-hover: #4338ca;
+    color-scheme: light;
+    --nen: #f8fafc;
+    --chu: #1e293b;
+    --nen-nhan: #eef2ff;
+    --chu-phu: #58677e;
+    --vien: #e2e8f0;
+    --the: #fff;
+    --nhan: #4f46e5;
+    --tieu-de: #4338ca;
+    --quyen-loi: #475569;
+    --nen-nut: #f1f5f9;
+    --chu-nut-phu: #334155;
+    --tieu-diem: #818cf8;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --nen: #0f172a;
+        --chu: #f1f5f9;
+        --nen-nhan: #292e59;
+        --chu-phu: #bdcbe0;
+        --vien: #475569;
+        --the: #1e293b;
+        --nhan: #4f46e5;
+        --tieu-de: #c2c6ff;
+        --quyen-loi: #d5dfed;
+        --nen-nut: #334155;
+        --chu-nut-phu: #f8fafc;
+        --tieu-diem: #a5b4fc;
+    }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background: var(--nen);
+    color: var(--chu);
+    font-family: Arial, sans-serif;
+}
+
+.bangGia {
+    width: 1050px;
+    max-width: 100%;
+    padding: 36px 24px;
+    background: linear-gradient(135deg, var(--nen-nhan), var(--nen));
+}
+
+.tieuDe {
+    margin-bottom: 38px;
+    text-align: center;
+}
+
+.tieuDe h1 {
+    margin: 0 0 10px;
+    font-size: 30px;
+}
+
+.tieuDe p {
+    margin: 0;
+    color: var(--chu-phu);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.danhSachGoi {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.goi {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 26px 20px;
+    border: 2px solid var(--vien);
+    border-radius: 14px;
+    background: var(--the);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+    text-align: center;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.goi:hover,
+.goi:focus-within {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 30px rgba(15, 23, 42, 0.12);
+}
+
+.goi.hot {
+    border-color: var(--tieu-diem);
+    transform: translateY(-10px);
+    box-shadow: 0 16px 32px rgba(79, 70, 229, 0.2);
+}
+
+.goi.hot:hover,
+.goi.hot:focus-within {
+    transform: translateY(-16px);
+    box-shadow: 0 22px 36px rgba(79, 70, 229, 0.28);
+}
+
+.nhan {
+    display: inline-block;
+    padding: 5px 13px;
+    border-radius: 999px;
+    background: var(--nen-nhan);
+    color: var(--tieu-de);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.goi h2 {
+    margin: 14px 0 8px;
+    font-size: 21px;
+}
+
+.gia {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 4px;
+    margin: 0 0 22px;
+}
+
+.gia strong {
+    font-size: 44px;
+    line-height: 1.2;
+}
+
+.gia span {
+    color: var(--chu-phu);
+    font-size: 14px;
+}
+
+.quyenLoi {
+    width: 100%;
+    margin: 0 0 24px;
+    padding: 0;
+    list-style: none;
+    color: var(--quyen-loi);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.quyenLoi li {
+    margin-bottom: 9px;
+}
+
+.quyenLoi li:last-child {
+    margin-bottom: 0;
+}
+
+button {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.goi button {
+    width: 100%;
+    margin-top: auto;
+    background: var(--nen-nut);
+    color: var(--chu-nut-phu);
+}
+
+.goi button:hover {
+    background: var(--vien);
+}
+
+.goi.hot button,
+dialog button {
+    background: var(--nhan);
+    color: var(--chu-nut);
+}
+
+.goi.hot button:hover,
+dialog button:hover {
+    background: var(--nut-hover);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+button:focus-visible {
+    outline: 3px solid var(--tieu-diem);
+    outline-offset: 4px;
+}
+
+dialog {
+    width: 420px;
+    max-width: calc(100% - 32px);
+    padding: 28px;
+    border: 1px solid var(--vien);
+    border-radius: 14px;
+    background: var(--the);
+    color: var(--chu);
+}
+
+dialog::backdrop {
+    background: rgba(15, 23, 42, 0.55);
+}
+
+dialog h2 {
+    margin: 0 0 14px;
+    color: var(--tieu-de);
+}
+
+dialog p {
+    line-height: 1.6;
+}
+
+.ghiChu {
+    color: var(--chu-phu);
+    font-size: 14px;
+}
+
+dialog form {
+    margin-top: 20px;
+    text-align: right;
+}
+
+@media (max-width: 760px) {
+    body {
+        padding: 24px 16px;
+    }
+
+    .bangGia {
+        padding: 28px 16px;
+    }
+
+    .danhSachGoi {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        max-width: 420px;
+        margin: 0 auto;
+    }
+
+    .goi.hot {
+        transform: none;
+    }
+
+    .goi.hot:hover,
+    .goi.hot:focus-within {
+        transform: translateY(-6px);
+    }
+
+    .tieuDe h1 {
+        font-size: 26px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .goi,
+    button {
+        transition: none;
+    }
+}
