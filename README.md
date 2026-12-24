@@ -668,3 +668,208 @@ git clone https://github.com/nguyenviettoan456/cse122-2551261089.git
 ## 5. Screenshot - Ảnh chụp kết quả
 
 ![Giao diện bài tập 20](ex20/images/image.png)
+# Bài 21 - Bố cục cổng thông tin 4 vùng với CSS Grid Areas
+
+## 1. Description - Mô tả bài tập
+
+Xây dựng trang web cổng thông tin bài tập lập trình Web
+bằng HTML5 và CSS3.
+
+- Thiết kế bố cục gồm 4 vùng: Banner, Menu, Main và quảng cáo.
+- Sử dụng grid-template-areas để phân chia bố cục.
+- Thiết kế thanh menu dọc bên trái với nền chuyển sắc.
+- Hiển thị nội dung bài tập tại vùng chính.
+- Hiển thị hình ảnh quảng cáo bên phải.
+- Sử dụng Media Query để chuyển sang bố cục một cột
+  trên thiết bị di động.
+
+Bài tập giúp rèn luyện kỹ năng sử dụng CSS Grid Areas
+và thiết kế giao diện Responsive.
+
+## 2. Installation - Cài đặt
+
+Tải mã nguồn từ GitHub:
+
+```bash
+git clone https://github.com/nguyenviettoan456/cse122-2551261089.git
+```
+
+- Mở dự án bằng Visual Studio Code.
+- Truy cập thư mục ex21.
+- Cài đặt tiện ích Live Server.
+
+## 3. Usage - Hướng dẫn chạy
+
+- Mở file `index.html` trong Visual Studio Code.
+- Nhấn chuột phải và chọn `Open with Live Server`.
+- Quan sát bố cục 4 vùng của trang web.
+- Thay đổi kích thước trình duyệt để kiểm tra Responsive.
+
+## 4. Author - Thông tin tác giả
+
+- **Họ và tên:** Nguyễn Viết Toàn
+- **Mã sinh viên:** 2551261089
+- **Lớp:** 67TTNT1
+- **Môn học:** Lập trình Web cơ bản
+- **GitHub:** [nguyenviettoan456](https://github.com/nguyenviettoan456)
+- **Repository:** [cse122-2551261089](https://github.com/nguyenviettoan456/cse122-2551261089)
+
+## 5. Screenshot - Ảnh chụp kết quả
+
+![Giao diện bài tập 21](ex21/images/image.png)
+# Bài 22 - Chế độ Tối / Sáng (Dark / Light Theme)
+
+## 1. Description - Mô tả bài tập
+
+Xây dựng trang web hỗ trợ chuyển đổi chế độ sáng và tối
+bằng HTML5, CSS3 và JavaScript.
+
+- Sử dụng CSS Custom Properties để quản lý màu sắc.
+- Khai báo bảng màu mặc định trong :root.
+- Thiết lập bảng màu tối thông qua class .toi.
+- Thiết kế nút gạt Toggle Switch.
+- Sử dụng JavaScript để chuyển đổi chế độ giao diện.
+- Sử dụng Transition để tạo hiệu ứng chuyển màu mượt mà.
+- Không sử dụng hình ảnh bên ngoài.
+
+Bài tập giúp rèn luyện kỹ năng sử dụng biến CSS,
+xử lý sự kiện và thay đổi giao diện bằng JavaScript.
+
+## 2. Installation - Cài đặt
+
+Tải mã nguồn từ GitHub:
+
+```bash
+git clone https://github.com/nguyenviettoan456/cse122-2551261089.git
+```
+
+- Mở dự án bằng Visual Studio Code.
+- Truy cập thư mục ex22.
+- Cài đặt tiện ích Live Server.
+
+## 3. Usage - Hướng dẫn chạy
+
+- Mở file `index.html` trong Visual Studio Code.
+- Nhấn chuột phải và chọn `Open with Live Server`.
+- Nhấn nút gạt để chuyển đổi chế độ sáng và tối.
+- Quan sát sự thay đổi màu sắc của giao diện.
+- Kiểm tra hiệu ứng chuyển đổi giữa hai chế độ.
+
+## 4. Author - Thông tin tác giả
+
+- **Họ và tên:** Nguyễn Viết Toàn
+- **Mã sinh viên:** 2551261089
+- **Lớp:** 67TTNT1
+- **Môn học:** Lập trình Web cơ bản
+- **GitHub:** [nguyenviettoan456](https://github.com/nguyenviettoan456)
+- **Repository:** [cse122-2551261089](https://github.com/nguyenviettoan456/cse122-2551261089)
+
+## 5. Screenshot - Ảnh chụp kết quả
+
+![Giao diện bài tập 22](ex22/images/image.png)
+# Bài 23 - Thư viện ảnh với hiệu ứng Hover
+
+## 1. Description - Mô tả bài tập
+
+Xây dựng trang web thư viện ảnh giới thiệu 6 danh thắng
+Việt Nam bằng HTML5 và CSS3.
+
+- Hiển thị 6 hình ảnh theo bố cục lưới 3 cột.
+- Thiết kế các ô ảnh bo góc và có hiệu ứng đổ bóng.
+- Sử dụng object-fit: cover để hình ảnh không bị méo.
+- Tạo lớp phủ Linear Gradient ở phía dưới hình ảnh.
+- Hiển thị tên danh thắng trên lớp phủ.
+- Tạo hiệu ứng phóng to hình ảnh khi rê chuột.
+- Sử dụng Transition để chuyển động mượt mà.
+
+Bài tập giúp rèn luyện kỹ năng sử dụng CSS Grid,
+Transform, Transition và hiệu ứng Hover.
+
+## 2. Installation - Cài đặt
+
+Tải mã nguồn từ GitHub:
+
+```bash
+git clone https://github.com/nguyenviettoan456/cse122-2551261089.git
+```
+
+- Mở dự án bằng Visual Studio Code.
+- Truy cập thư mục ex23.
+- Cài đặt tiện ích Live Server.
+
+## 3. Usage - Hướng dẫn chạy
+
+- Mở file `index.html` trong Visual Studio Code.
+- Nhấn chuột phải và chọn `Open with Live Server`.
+- Quan sát thư viện ảnh các danh thắng Việt Nam.
+- Di chuyển chuột vào từng hình ảnh.
+- Kiểm tra hiệu ứng phóng to và lớp phủ hình ảnh.
+
+## 4. Author - Thông tin tác giả
+
+- **Họ và tên:** Nguyễn Viết Toàn
+- **Mã sinh viên:** 2551261089
+- **Lớp:** 67TTNT1
+- **Môn học:** Lập trình Web cơ bản
+- **GitHub:** [nguyenviettoan456](https://github.com/nguyenviettoan456)
+- **Repository:** [cse122-2551261089](https://github.com/nguyenviettoan456/cse122-2551261089)
+
+## 5. Screenshot - Ảnh chụp kết quả
+
+![Giao diện bài tập 23](ex23/images/image.png)
+# Bài 24 - Bảng giá khóa học
+
+## 1. Description - Mô tả bài tập
+
+Xây dựng trang web bảng giá khóa học bằng HTML5 và CSS3.
+
+Trang web hiển thị 3 gói dịch vụ:
+
+- Starter: Gói cơ bản miễn phí.
+- Pro: Gói phổ biến với giá 499.000 đồng/tháng.
+- Team: Gói nâng cao với giá 1.200.000 đồng/tháng.
+
+Các đặc điểm giao diện:
+
+- Thiết kế 3 thẻ bảng giá có chiều cao bằng nhau.
+- Làm nổi bật gói Pro ở vị trí trung tâm.
+- Hiển thị danh sách quyền lợi của từng gói.
+- Sử dụng Flexbox để căn chỉnh các nút ở cuối thẻ.
+- Chuyển sang bố cục một cột trên màn hình nhỏ.
+- Sử dụng CSS thuần, không sử dụng Bootstrap.
+
+Bài tập giúp rèn luyện kỹ năng xây dựng bố cục,
+thiết kế thẻ dịch vụ và giao diện Responsive.
+
+## 2. Installation - Cài đặt
+
+Tải mã nguồn từ GitHub:
+
+```bash
+git clone https://github.com/nguyenviettoan456/cse122-2551261089.git
+```
+
+- Mở dự án bằng Visual Studio Code.
+- Truy cập thư mục ex24.
+- Cài đặt tiện ích Live Server.
+
+## 3. Usage - Hướng dẫn chạy
+
+- Mở file `index.html` trong Visual Studio Code.
+- Nhấn chuột phải và chọn `Open with Live Server`.
+- Quan sát bảng giá và quyền lợi của từng gói.
+- Kiểm tra cách làm nổi bật gói Pro.
+- Thay đổi kích thước trình duyệt để kiểm tra Responsive.
+
+## 4. Author - Thông tin tác giả
+
+- **Họ và tên:** Nguyễn Viết Toàn
+- **Mã sinh viên:** 2551261089
+- **Lớp:** 67TTNT1
+- **Môn học:** Lập trình Web cơ bản
+- **GitHub:** [nguyenviettoan456](https://github.com/nguyenviettoan456)
+- **Repository:** [cse122-2551261089](https://github.com/nguyenviettoan456/cse122-2551261089)
+
+## 5. Screenshot - Ảnh chụp kết quả
+
+![Giao diện bài tập 24](ex24/images/image.png)
