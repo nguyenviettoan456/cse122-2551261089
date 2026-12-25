@@ -9,4 +9,11 @@ const thongTin = {
     Team: "1.200.000 đ/tháng: mọi quyền lợi gói Pro, dự án nhóm và mentor riêng."
 };
 
+cacNut.forEach(function (nut) {
+    nut.addEventListener("click", function () {
+        const goi = nut.dataset.goi;
 
+        tenGoi.textContent = "Bạn đã chọn gói " + goi;
+       
+    });
+});
