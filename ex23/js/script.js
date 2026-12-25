@@ -5,5 +5,8 @@ document.querySelectorAll(".oAnh img").forEach(function (anh) {
         anh.closest("figure").classList.add("loiAnh");
     }
 
-  
+    anh.addEventListener("error", hienChuThich);
+    if (anh.complete && !anh.naturalWidth) {
+        hienChuThich();
+    }
 });
