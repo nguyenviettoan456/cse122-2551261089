@@ -24,4 +24,6 @@ nutDoiCheDo.addEventListener("click", function () {
 
 const heThong = window.matchMedia("(prefers-color-scheme: dark)");
 datCheDo(heThong.matches);
-
+heThong.addEventListener("change", function (event) {
+    datCheDo(event.matches);
+});
