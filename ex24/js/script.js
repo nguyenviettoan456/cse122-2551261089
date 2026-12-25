@@ -14,6 +14,8 @@ cacNut.forEach(function (nut) {
         const goi = nut.dataset.goi;
 
         tenGoi.textContent = "Bạn đã chọn gói " + goi;
-       
+        thongTinGoi.textContent = thongTin[goi];
+
+        hopThoai.showModal();
     });
 });
