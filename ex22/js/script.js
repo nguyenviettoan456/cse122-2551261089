@@ -22,3 +22,6 @@ nutDoiCheDo.addEventListener("click", function () {
     datCheDo(!dangToi);
 });
 
+const heThong = window.matchMedia("(prefers-color-scheme: dark)");
+datCheDo(heThong.matches);
+
