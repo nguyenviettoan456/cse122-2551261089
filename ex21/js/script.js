@@ -9,3 +9,5 @@ function capNhatMenu() {
     });
 }
 
+window.addEventListener("hashchange", capNhatMenu);
+capNhatMenu();
