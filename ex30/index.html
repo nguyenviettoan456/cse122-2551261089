@@ -21,6 +21,7 @@
             <main class="col p-7" id="tongQuan">
                 <header class="d-flex justify-content-between align-items-center mb-7 flex-wrap gap-3">
                     <h3 class="fw-bold mb-0">Bảng điều khiển học phần Web</h3>
+                    <button class="btn-solid theme-primary btn-sm" id="them">+ Thêm bài tập</button>
                 </header>
                 <div class="row g-5 mb-7" id="sinhVien">
                     <div class="md:col-3">
@@ -89,9 +90,19 @@
                         </li>
                     </ul>
                 </section>
+                <section id="baiTap" class="card mt-7" hidden>
+                    <header class="card-header fw-bold">Bài tập</header>
+                    <form class="card-body" id="frmBaiTap">
+                        <label class="form-label" for="ten">Tên bài tập</label>
+                        <input class="form-control" id="ten" required maxlength="120">
+                        <button class="btn-solid theme-primary align-self-start mt-3">Thêm</button>
+                    </form>
+                    <ul class="list-group list-group-flush" id="danhSach"></ul>
+                </section>
             </main>
         </div>
     </div>
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="js/script.js"></script>
 </body>
 </html>
