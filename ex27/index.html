@@ -17,6 +17,8 @@
                     <div class="card-body">
                         <h5 class="card-title">Hang Sơn Đoòng</h5>
                         <p class="card-text fg-3">Hang động tự nhiên lớn nhất thế giới tại Quảng Bình.</p>
+                        <button class="btn-solid theme-danger mt-auto w-100" data-bs-toggle="dialog" data-bs-target="#md"
+                            data-title="Hang Sơn Đoòng" data-info="Đăng ký chuyến thám hiểm có hướng dẫn viên và chuẩn bị thể lực trước khi đi.">Chi tiết</button>
                     </div>
                 </article>
             </div>
@@ -26,6 +28,8 @@
                     <div class="card-body">
                         <h5 class="card-title">Đồng bằng sông Cửu Long</h5>
                         <p class="card-text fg-3">Chợ nổi, miệt vườn trái cây và văn hóa sông nước miền Tây.</p>
+                        <button class="btn-solid theme-danger mt-auto w-100" data-bs-toggle="dialog" data-bs-target="#md"
+                            data-title="Đồng bằng sông Cửu Long" data-info="Khởi hành sớm để tham quan chợ nổi Cái Răng, sau đó ghé vườn trái cây.">Chi tiết</button>
                     </div>
                 </article>
             </div>
@@ -35,11 +39,24 @@
                     <div class="card-body">
                         <h5 class="card-title">Động Phong Nha</h5>
                         <p class="card-text fg-3">Hệ thống thạch nhũ kỳ ảo bên dòng sông Son xanh biếc.</p>
+                        <button class="btn-solid theme-danger mt-auto w-100" data-bs-toggle="dialog" data-bs-target="#md"
+                            data-title="Động Phong Nha" data-info="Đi thuyền trên sông Son để vào động và ngắm các khối thạch nhũ.">Chi tiết</button>
                     </div>
                 </article>
             </div>
         </div>
     </main>
+    <dialog class="dialog" id="md" aria-labelledby="mdTitle">
+        <div class="dialog-header">
+            <h5 class="dialog-title" id="mdTitle"></h5>
+            <button class="btn-close" data-bs-dismiss="dialog" aria-label="Đóng"></button>
+        </div>
+        <div class="dialog-body" id="mdBody"></div>
+        <div class="dialog-footer">
+            <button class="btn-solid theme-secondary" data-bs-dismiss="dialog">Đóng</button>
+        </div>
+    </dialog>
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="js/script.js"></script>
 </body>
 </html>
