@@ -11,3 +11,9 @@
     flex-wrap: wrap;
     overflow-wrap: anywhere;
 }
+
+@media (max-width: 767px) {
+    .sidebar {
+        width: 100%;
+    }
+}
