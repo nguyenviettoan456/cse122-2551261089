@@ -6,3 +6,9 @@
     height: 360px;
     object-fit: cover;
 }
+
+@media (max-width: 575px) {
+    .carousel-item .position-absolute {
+        width: 90%;
+    }
+}
