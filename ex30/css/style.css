@@ -5,3 +5,9 @@
 .progress {
     --bs-progress-height: 6px;
 }
+
+.list-group-item {
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    overflow-wrap: anywhere;
+}
