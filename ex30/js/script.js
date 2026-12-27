@@ -7,6 +7,7 @@ function openTasks() {
 }
 
 document.querySelector("#them").addEventListener("click", openTasks);
+document.querySelector('a[href="#baiTap"]').addEventListener("click", openTasks);
 document.querySelector("#frmBaiTap").addEventListener("submit", event => {
     event.preventDefault();
     if (!title.value.trim()) return;
