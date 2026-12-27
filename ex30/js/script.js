@@ -15,4 +15,6 @@ document.querySelector("#frmBaiTap").addEventListener("submit", event => {
     item.className = "list-group-item";
     item.textContent = title.value.trim();
     document.querySelector("#danhSach").append(item);
+    title.value = "";
+    title.focus();
 });
